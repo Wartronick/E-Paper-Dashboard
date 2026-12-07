@@ -57,10 +57,6 @@ No hardcoded credentials are required to deploy the firmware:
 
 ## Electrical Schematic & Hardware
 
-<p align="center">
-  <img src="Cad/Electrical/E_Paper_Dashboard.png" width="100%" alt="Complete Wiring Schematic - ESP32-C3 E-Paper Dashboard" />
-</p>
-
 - Editable KiCad schematic: [`Cad/Electrical/E_Paper_Dashboard.kicad_sch`](Cad/Electrical/E_Paper_Dashboard.kicad_sch)
 
 | Component | Specification |
